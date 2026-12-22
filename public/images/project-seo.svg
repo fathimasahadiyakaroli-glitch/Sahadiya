@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="52%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1A2230" />
+      <stop offset="55%" stop-color="#0E1118" />
+      <stop offset="100%" stop-color="#0B0D12" />
+    </radialGradient>
+    <radialGradient id="mintOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A6E3D0" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#A6E3D0" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#A6E3D0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lavenderOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B6A0FF" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#B6A0FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#B6A0FF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glassPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="45%" stop-color="#A6E3D0" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="glassEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A6E3D0" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#B6A0FF" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="barMint1" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#A6E3D0" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#A6E3D0" stop-opacity="0.88" />
+    </linearGradient>
+    <linearGradient id="barLav" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#B6A0FF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#B6A0FF" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="curveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B6A0FF" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#A6E3D0" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F5F5F5" stop-opacity="0.9" />
+    </linearGradient>
+    <pattern id="fluted" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="8" height="16" fill="#FFFFFF" fill-opacity="0.035" />
+      <rect x="8" width="8" height="16" fill="#000000" fill-opacity="0.15" />
+    </pattern>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" />
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bgGlow)" />
+
+  <!-- Subtle architectural floor grid -->
+  <g opacity="0.16" stroke="#A3AAB5" stroke-width="1">
+    <path d="M 160 720 L 1440 720" />
+    <path d="M 240 660 L 1360 660" />
+    <path d="M 320 600 L 1280 600" />
+    <path d="M 400 540 L 1200 540" />
+    <path d="M 480 480 L 1120 480" />
+    <path d="M 300 760 L 560 440" />
+    <path d="M 550 760 L 680 440" />
+    <path d="M 800 760 L 800 440" />
+    <path d="M 1050 760 L 920 440" />
+    <path d="M 1300 760 L 1040 440" />
+  </g>
+
+  <!-- Atmospheric lighting orbs -->
+  <ellipse cx="980" cy="340" rx="340" ry="260" fill="url(#mintOrb)" />
+  <ellipse cx="560" cy="520" rx="300" ry="220" fill="url(#lavenderOrb)" />
+
+  <!-- Back glass plane -->
+  <g transform="translate(270, 150)">
+    <rect x="0" y="0" width="960" height="540" rx="28" fill="url(#glassPlate)" stroke="url(#glassEdge)" stroke-width="1.5" />
+    <rect x="0" y="0" width="320" height="540" rx="28" fill="url(#fluted)" opacity="0.8" />
+  </g>
+
+  <!-- Ascending architectural signal pillars -->
+  <g>
+    <rect x="400" y="485" width="64" height="145" rx="12" fill="url(#barLav)" stroke="#B6A0FF" stroke-opacity="0.35" stroke-width="1" />
+    <rect x="515" y="430" width="64" height="200" rx="12" fill="url(#barLav)" stroke="#B6A0FF" stroke-opacity="0.4" stroke-width="1" />
+    <rect x="630" y="370" width="64" height="260" rx="12" fill="url(#barMint1)" stroke="#A6E3D0" stroke-opacity="0.45" stroke-width="1" />
+    <rect x="745" y="315" width="64" height="315" rx="12" fill="url(#barMint1)" stroke="#A6E3D0" stroke-opacity="0.5" stroke-width="1" />
+    <rect x="860" y="255" width="64" height="375" rx="12" fill="url(#barMint1)" stroke="#A6E3D0" stroke-opacity="0.6" stroke-width="1" />
+    <rect x="975" y="190" width="64" height="440" rx="12" fill="url(#barMint1)" stroke="#A6E3D0" stroke-opacity="0.75" stroke-width="1.5" />
+  </g>
+
+  <!-- Foreground smoked prism frame + curve -->
+  <g transform="translate(360, 210)">
+    <rect x="0" y="0" width="880" height="470" rx="24" fill="#0B0D12" fill-opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2" />
+    <path d="M 70 365 C 210 340, 290 265, 420 245 C 550 225, 620 140, 790 82" stroke="#A6E3D0" stroke-opacity="0.28" stroke-width="12" stroke-linecap="round" filter="url(#softBlur)" />
+    <path d="M 70 365 C 210 340, 290 265, 420 245 C 550 225, 620 140, 790 82" stroke="url(#curveStroke)" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Search lens / prism emblem -->
+    <g transform="translate(765, 68)">
+      <circle cx="0" cy="0" r="34" fill="#0B0D12" fill-opacity="0.65" stroke="#A6E3D0" stroke-width="2" />
+      <circle cx="0" cy="0" r="14" fill="#A6E3D0" fill-opacity="0.9" />
+      <circle cx="0" cy="0" r="52" stroke="#A6E3D0" stroke-opacity="0.25" stroke-width="1" />
+    </g>
+
+    <!-- Minimal geometric nodes -->
+    <circle cx="70" cy="365" r="7" fill="#B6A0FF" />
+    <circle cx="420" cy="245" r="8" fill="#A6E3D0" />
+    <circle cx="620" cy="158" r="8" fill="#A6E3D0" />
+  </g>
+</svg>
+
